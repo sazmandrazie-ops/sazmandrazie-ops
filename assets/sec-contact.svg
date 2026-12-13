@@ -30,6 +30,6 @@
     <line x1="290" y1="30" x2="930" y2="30" stroke="#ffb347" stroke-opacity="0.45" stroke-dasharray="2 6">
       <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="1.6s" repeatCount="indefinite"/>
     </line>
-    <text x="980" y="36" text-anchor="end" font-size="15" fill="#ffb347" opacity="0.85">[05]</text>
+    <text x="980" y="36" text-anchor="end" font-size="15" fill="#ffb347" opacity="0.85">[04]</text>
   </g>
 </svg>

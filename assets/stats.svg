@@ -20,6 +20,10 @@
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
+  <rect width="1000" height="140" rx="12" fill="url(#bgst)"/>
+  <rect width="1000" height="140" rx="12" fill="url(#halost)"/>
+  <rect width="1000" height="140" rx="12" fill="url(#scanst)"/>
+  <rect x="0.5" y="0.5" width="999" height="139" rx="11.5" fill="none" stroke="#3cff6e" stroke-opacity="0.35"><animate attributeName="stroke-opacity" values="0.25;0.6;0.25" dur="4s" repeatCount="indefinite"/></rect>
   <g font-family="ui-monospace,SFMono-Regular,Consolas,'JetBrains Mono',Menlo,monospace"><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.30s" fill="freeze"/>
     <rect x="14.0" y="14" width="232.5" height="112" rx="10" fill="#3cff6e" fill-opacity="0.05" stroke="#3cff6e" stroke-opacity="0.35"/>
     <rect x="14.0" y="14" width="3" height="112" rx="1.5" fill="#3cff6e"/>
