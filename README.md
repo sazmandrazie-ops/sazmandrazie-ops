@@ -1,15 +1,17 @@
 <p align="center">
-  <img src="header.svg" width="100%" alt="Razie Sazmand, cryptography, Tehran">
+  <img src="header.svg" width="100%" alt="Razie Sazmand, post-quantum cryptography, Tehran">
 </p>
 
 <img src="assets/sec-about.svg" width="100%" alt="cat about.md">
 
 I'm a master's student in cryptography for secure telecommunications at Iran University of Science and
-Technology. Most of my attention goes to post-quantum schemes: lattice-based KEMs, hash-based signatures,
-and the gap between what a construction is proven to do and what people assume it does.
+Technology (IUST). Most of my attention goes to NIST's Additional Post-Quantum Digital Signature
+candidates—specifically multivariate quadratic (UOV-family) schemes—backed by cryptographic mathematics and
+lattice-based foundations.
 
-`sc` is the first project I'm putting my name on. The others below I build together with
-[Alireza Fazlollahi](https://github.com/arkanzasfeziiii).
+Alongside my thesis research on software implementation security and constant-time behavior on Linux, I'm
+building practical foundations in Linux kernel internals, networking (`Network+`), and offensive security
+(`CEH`, `PWK`).
 
 <p align="center">
   <img src="assets/stats.svg" width="100%" alt="3 KEMs over independent assumptions · 2 signature families · 1024 signatures per Anti Matter key · 37 tests">
@@ -21,23 +23,10 @@ and the gap between what a construction is proven to do and what people assume i
   <a href="https://github.com/sazmandrazie-ops/sc-crypto"><img src="assets/sc.svg" width="100%" alt="sc: post-quantum file encryption and signatures in Rust"></a>
 </p>
 
-<img src="assets/sec-cobuilt.svg" width="100%" alt="ls ~/projects/co-built">
-
-<p align="center">
-  <img src="assets/nullpath.svg" width="49%" alt="NULLPATH: browser-based cyber range, 66 missions, 110 commands, 204 tests">
-  <a href="https://github.com/arkanzasfeziiii/bug-bounty-scout"><img src="assets/scout.svg" width="49%" alt="Bug Bounty Scout: Chrome extension that marks where to test"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/arkanzasfeziiii/arc-assistant"><img src="assets/arc.svg" width="49%" alt="ARC: Persian-first voice assistant for Android"></a>
-  <img src="assets/amngar.svg" width="49%" alt="Amngar: offline-first security platform, in development">
-</p>
-
-<p align="center"><sub>Built with <a href="https://github.com/arkanzasfeziiii">@arkanzasfeziiii</a>. Source for these projects is private; each repository documents what the project does and how it is built.</sub></p>
-
 <img src="assets/sec-arsenal.svg" width="100%" alt="cat knowledge.conf">
 
 <p align="center">
-  <img src="assets/arsenal.svg" width="100%" alt="Theory: lattices (MLWE/LWE), hash-based signatures, elliptic curves, perfect secrecy, secret sharing, IND-CCA2/EUF-CMA, Wegman-Carter MACs, KEM combiners. Standards: FIPS 203 ML-KEM, FIPS 204 ML-DSA, FIPS 205 SLH-DSA, FrodoKEM, X448, HKDF-SHA512, AES-256-GCM, NIST PQC. Build: Rust, RustCrypto, testing, benchmarks, binary formats, threat models.">
+  <img src="assets/arsenal.svg" width="100%" alt="Crypto and Math: Multivariate (MQ/UOV), Mathematics of Crypto, Finite Fields GF(q), Lattices (LWE/MLWE), EUF-CMA/sUF-CMA, Side-Channels. NIST PQC: Additional Sigs Round 3, SNOVA, MAYO, QR-UOV, UOV, NIST IR 8610, KAT Vectors, SHA-3/SHAKE, AES. Security and Linux: Network+, CEH, PWK, Kali Linux, Linux Kernel Basics, C, Python, Bash, Valgrind, Constant-Time/dudect.">
 </p>
 
 <img src="assets/sec-contact.svg" width="100%" alt="./contact.sh">

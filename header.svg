@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Razie Sazmand, cryptography, Tehran">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Razie Sazmand, post-quantum cryptography, Tehran">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#07130d"/>
@@ -26,22 +26,22 @@
   <circle cx="26" cy="20" r="6" fill="#ff5f56"/>
   <circle cx="46" cy="20" r="6" fill="#ffbd2e"/>
   <circle cx="66" cy="20" r="6" fill="#3cff6e"/>
-  <text x="500" y="25" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#a9d9bf" opacity="0.8">razie@lattice: ~</text>
+  <text x="500" y="25" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#a9d9bf" opacity="0.8">razie@pqc: ~</text>
 
   <g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="20">
     <g clip-path="url(#c1)">
       <text x="34" y="102"><tspan fill="#58ffa0">❯</tspan><tspan fill="#d8ffe8" dx="10">whoami</tspan></text>
     </g>
     <g clip-path="url(#c2)" filter="url(#glow)">
-      <text x="34" y="134" fill="#3cff6e" font-size="28" font-weight="700" letter-spacing="1">Razie Sazmand <tspan fill="#2f9654" font-weight="400" font-size="20">· cryptography</tspan></text>
+      <text x="34" y="134" fill="#3cff6e" font-size="28" font-weight="700" letter-spacing="1">Razie Sazmand <tspan fill="#2f9654" font-weight="400" font-size="20">· post-quantum cryptography</tspan></text>
     </g>
     <g clip-path="url(#c3)">
       <text x="34" y="174"><tspan fill="#58ffa0">❯</tspan><tspan fill="#d8ffe8" dx="10">cat focus.txt</tspan></text>
     </g>
     <g clip-path="url(#c4)" fill="#a9d9bf" font-size="18">
-      <text x="34" y="206">post-quantum cryptography · secure communications · Tehran</text>
+      <text x="34" y="206">multivariate signatures · NIST PQC Round 3 · Tehran</text>
       <text x="34" y="234">M.Sc., cryptography for secure telecommunications · IUST</text>
-      <text x="34" y="262"><tspan fill="#2f9654">#</tspan> lattices, hash-based signatures, and the proofs underneath them.</text>
+      <text x="34" y="262"><tspan fill="#2f9654">#</tspan> UOV-family schemes, lattice math, and implementation security.</text>
     </g>
   </g>
 
