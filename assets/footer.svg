@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-label="A proof sketch is not a proof. Say which one you have.">
+  <defs>
+    <linearGradient id="bgfoot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07130d"/><stop offset="1" stop-color="#04070a"/>
+    </linearGradient>
+    <radialGradient id="halofoot" cx="0.85" cy="0" r="0.9">
+      <stop offset="0" stop-color="#3cff6e" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#3cff6e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scanfoot" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#3cff6e" opacity="0.04"/>
+    </pattern>
+    <linearGradient id="sweepfoot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3cff6e" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3cff6e" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#3cff6e" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowfoot" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="110" rx="12" fill="url(#bgfoot)"/>
+  <rect width="1000" height="110" rx="12" fill="url(#halofoot)"/>
+  <rect width="1000" height="110" rx="12" fill="url(#scanfoot)"/>
+  <rect x="0.5" y="0.5" width="999" height="109" rx="11.5" fill="none" stroke="#3cff6e" stroke-opacity="0.35"><animate attributeName="stroke-opacity" values="0.25;0.6;0.25" dur="4s" repeatCount="indefinite"/></rect>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,'JetBrains Mono',Menlo,monospace" font-size="15">
+    <text x="24" y="38"><tspan fill="#3cff6e">❯</tspan><tspan fill="#d8ffe8" dx="10">exit</tspan></text>
+    <text x="24" y="64" fill="#3cff6e" filter="url(#glowfoot)"># A proof sketch is not a proof. Say which one you have.</text>
+    <text x="24" y="90" font-size="13" fill="#2f9654">logout · connection closed · Persian / English</text>
+    <rect x="363.4" y="79" width="9" height="14" fill="#3cff6e"><animate attributeName="opacity" values="1;0;1" dur="1.1s" begin="0s" repeatCount="indefinite" calcMode="discrete"/></rect>
+    <text x="976" y="38" text-anchor="end" font-size="12" fill="#2f9654">Tehran · UTC+03:30</text>
+  </g>
+</svg>

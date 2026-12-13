@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="300" viewBox="0 0 500 300" role="img" aria-label="NULLPATH: A browser-based cyber range with no VMs to provision. Grading reads what you actually typed, never a score sent by the client. Every mission is solved through the real HTTP API in CI.">
+  <defs>
+    <linearGradient id="bgnullpath" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07130d"/><stop offset="1" stop-color="#04070a"/>
+    </linearGradient>
+    <radialGradient id="halonullpath" cx="0.85" cy="0" r="0.9">
+      <stop offset="0" stop-color="#3cff6e" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#3cff6e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scannullpath" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#3cff6e" opacity="0.04"/>
+    </pattern>
+    <linearGradient id="sweepnullpath" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3cff6e" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3cff6e" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#3cff6e" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glownullpath" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="500" height="300" rx="12" fill="url(#bgnullpath)"/>
+  <rect width="500" height="300" rx="12" fill="url(#halonullpath)"/>
+  <rect width="500" height="300" rx="12" fill="url(#scannullpath)"/>
+  <rect x="0" y="-80" width="500" height="80" fill="url(#sweepnullpath)"><animate attributeName="y" values="-80;300" dur="5s" repeatCount="indefinite"/></rect>
+  <rect x="0.5" y="0.5" width="499" height="299" rx="11.5" fill="none" stroke="#3cff6e" stroke-opacity="0.35"><animate attributeName="stroke-opacity" values="0.25;0.6;0.25" dur="4s" repeatCount="indefinite"/></rect>
+  <path d="M1 33 V12 a11 11 0 0 1 11 -11 H488 a11 11 0 0 1 11 11 V33 Z" fill="#0d2318"/>
+  <line x1="1" y1="33" x2="499" y2="33" stroke="#3cff6e" stroke-opacity="0.25"/>
+  <circle cx="22" cy="17" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="17" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="17" r="5.5" fill="#3cff6e"/>
+  <text x="250.0" y="22" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#a9d9bf" opacity="0.75">~/projects/nullpath</text>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,'JetBrains Mono',Menlo,monospace" font-size="11" font-weight="700"><rect x="415.2" y="8" width="70.8" height="18" rx="4" fill="#3cff6e" fill-opacity="0.12" stroke="#3cff6e" stroke-opacity="0.6"/><text x="450.6" y="21" text-anchor="middle" fill="#3cff6e" letter-spacing="1">CO-BUILT</text></g>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,'JetBrains Mono',Menlo,monospace">
+    <text x="24" y="76" font-size="28" font-weight="800" fill="#3cff6e" letter-spacing="0.5" filter="url(#glownullpath)">NULLPATH</text>
+    <text x="24" y="101" font-size="12.5" fill="#3cff6e" opacity="0.7">Python · FastAPI · SQLite · vanilla JS</text>
+    <line x1="24" y1="116" x2="476" y2="116" stroke="#3cff6e" stroke-opacity="0.2" stroke-dasharray="3 4"/>
+    <text x="24" y="142" font-size="13.5" fill="#a9d9bf">A browser-based cyber range with no VMs to provision.</text><text x="24" y="163" font-size="13.5" fill="#a9d9bf">Grading reads what you actually typed, never a score</text><text x="24" y="184" font-size="13.5" fill="#a9d9bf">sent by the client. Every mission is solved through the</text><text x="24" y="205" font-size="13.5" fill="#a9d9bf">real HTTP API in CI.</text>
+    <g font-size="12"><g><rect x="24.0" y="256" width="101.2" height="24" rx="5" fill="#3cff6e" fill-opacity="0.08" stroke="#3cff6e" stroke-opacity="0.45"/><text x="74.6" y="272.3" text-anchor="middle" fill="#d8ffe8">66 missions</text></g><g><rect x="133.2" y="256" width="108.4" height="24" rx="5" fill="#3cff6e" fill-opacity="0.08" stroke="#3cff6e" stroke-opacity="0.45"/><text x="187.4" y="272.3" text-anchor="middle" fill="#d8ffe8">110 commands</text></g><g><rect x="249.6" y="256" width="86.8" height="24" rx="5" fill="#3cff6e" fill-opacity="0.08" stroke="#3cff6e" stroke-opacity="0.45"/><text x="293.0" y="272.3" text-anchor="middle" fill="#d8ffe8">204 tests</text></g></g>
+  </g>
+  <path d="M14 274 v12 h12" fill="none" stroke="#3cff6e" stroke-width="2"/><path d="M486 274 v12 h-12" fill="none" stroke="#3cff6e" stroke-width="2"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-label="3 KEMs over independent assumptions, 2 signature families, 1024 signatures per Anti Matter key, 37 tests">
+  <defs>
+    <linearGradient id="bgst" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07130d"/><stop offset="1" stop-color="#04070a"/>
+    </linearGradient>
+    <radialGradient id="halost" cx="0.85" cy="0" r="0.9">
+      <stop offset="0" stop-color="#3cff6e" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#3cff6e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scanst" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#3cff6e" opacity="0.04"/>
+    </pattern>
+    <linearGradient id="sweepst" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3cff6e" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3cff6e" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#3cff6e" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowst" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,'JetBrains Mono',Menlo,monospace"><g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.30s" fill="freeze"/>
+    <rect x="14.0" y="14" width="232.5" height="112" rx="10" fill="#3cff6e" fill-opacity="0.05" stroke="#3cff6e" stroke-opacity="0.35"/>
+    <rect x="14.0" y="14" width="3" height="112" rx="1.5" fill="#3cff6e"/>
+    <text x="36.0" y="70" font-size="44" font-weight="800" fill="#3cff6e" filter="url(#glowst)">3</text>
+    <text x="68.4" y="70" font-size="15" fill="#3cff6e" opacity="0.8">KEMs</text>
+    <text x="36.0" y="96" font-size="13.5" fill="#a9d9bf">independent assumptions</text>
+    <rect x="36.0" y="108" width="0" height="3" rx="1.5" fill="#3cff6e" opacity="0.7">
+      <animate attributeName="width" from="0" to="188.5" dur="1.2s" begin="0.50s" fill="freeze"/>
+    </rect></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.55s" fill="freeze"/>
+    <rect x="260.5" y="14" width="232.5" height="112" rx="10" fill="#39d0ff" fill-opacity="0.05" stroke="#39d0ff" stroke-opacity="0.35"/>
+    <rect x="260.5" y="14" width="3" height="112" rx="1.5" fill="#39d0ff"/>
+    <text x="282.5" y="70" font-size="44" font-weight="800" fill="#39d0ff" filter="url(#glowst)">2</text>
+    <text x="314.9" y="70" font-size="15" fill="#39d0ff" opacity="0.8">sig families</text>
+    <text x="282.5" y="96" font-size="13.5" fill="#a9d9bf">lattice + hash-based</text>
+    <rect x="282.5" y="108" width="0" height="3" rx="1.5" fill="#39d0ff" opacity="0.7">
+      <animate attributeName="width" from="0" to="188.5" dur="1.2s" begin="0.75s" fill="freeze"/>
+    </rect></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.80s" fill="freeze"/>
+    <rect x="507.0" y="14" width="232.5" height="112" rx="10" fill="#ffb347" fill-opacity="0.05" stroke="#ffb347" stroke-opacity="0.35"/>
+    <rect x="507.0" y="14" width="3" height="112" rx="1.5" fill="#ffb347"/>
+    <text x="529.0" y="70" font-size="44" font-weight="800" fill="#ffb347" filter="url(#glowst)">1024</text>
+    <text x="640.6" y="70" font-size="15" fill="#ffb347" opacity="0.8">sigs</text>
+    <text x="529.0" y="96" font-size="13.5" fill="#a9d9bf">per Anti Matter key</text>
+    <rect x="529.0" y="108" width="0" height="3" rx="1.5" fill="#ffb347" opacity="0.7">
+      <animate attributeName="width" from="0" to="188.5" dur="1.2s" begin="1.00s" fill="freeze"/>
+    </rect></g>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.05s" fill="freeze"/>
+    <rect x="753.5" y="14" width="232.5" height="112" rx="10" fill="#b98cff" fill-opacity="0.05" stroke="#b98cff" stroke-opacity="0.35"/>
+    <rect x="753.5" y="14" width="3" height="112" rx="1.5" fill="#b98cff"/>
+    <text x="775.5" y="70" font-size="44" font-weight="800" fill="#b98cff" filter="url(#glowst)">37</text>
+    <text x="834.3" y="70" font-size="15" fill="#b98cff" opacity="0.8">tests</text>
+    <text x="775.5" y="96" font-size="13.5" fill="#a9d9bf">sc round-trip &amp; tamper</text>
+    <rect x="775.5" y="108" width="0" height="3" rx="1.5" fill="#b98cff" opacity="0.7">
+      <animate attributeName="width" from="0" to="188.5" dur="1.2s" begin="1.25s" fill="freeze"/>
+    </rect></g></g>
+</svg>

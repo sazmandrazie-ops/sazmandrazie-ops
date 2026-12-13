@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="58" viewBox="0 0 1000 58" role="img" aria-label="./contact.sh # find me">
+  <defs>
+    <linearGradient id="bgsec-contact" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07130d"/><stop offset="1" stop-color="#04070a"/>
+    </linearGradient>
+    <radialGradient id="halosec-contact" cx="0.85" cy="0" r="0.9">
+      <stop offset="0" stop-color="#ffb347" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scansec-contact" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffb347" opacity="0.04"/>
+    </pattern>
+    <linearGradient id="sweepsec-contact" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb347" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffb347" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowsec-contact" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="58" rx="10" fill="url(#bgsec-contact)"/>
+  <rect width="1000" height="58" rx="10" fill="url(#scansec-contact)"/>
+  <rect x="0" y="0" width="4" height="58" rx="2" fill="#ffb347" filter="url(#glowsec-contact)"/>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,'JetBrains Mono',Menlo,monospace">
+    <text x="18" y="36" font-size="19" fill="#ffb347" filter="url(#glowsec-contact)">❯</text>
+    <text x="40" y="36" font-size="19" font-weight="700" fill="#d8ffe8">./contact.sh</text>
+    <text x="195" y="36" font-size="14" fill="#2f9654"># find me</text>
+    <line x1="290" y1="30" x2="930" y2="30" stroke="#ffb347" stroke-opacity="0.45" stroke-dasharray="2 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="1.6s" repeatCount="indefinite"/>
+    </line>
+    <text x="980" y="36" text-anchor="end" font-size="15" fill="#ffb347" opacity="0.85">[05]</text>
+  </g>
+</svg>
